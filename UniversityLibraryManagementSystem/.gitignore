@@ -1,0 +1,10 @@
+
+# Compiled Java files
+*.class
+out/
+
+# Local library database
+library-data.dat
+
+# VS Code settings
+.vscode/
